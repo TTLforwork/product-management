@@ -1,5 +1,5 @@
 ﻿========================================================================
-LAB 7: SPRING BOOT & JPA CRUD - FULL SUBMISSION
+LAB 7: SPRING BOOT & JPA CRUD
 Course: Web Application Development
 ========================================================================
 
@@ -7,7 +7,6 @@ STUDENT INFORMATION
 -------------------
 Name:       Lê Tấn Thịnh
 Student ID: ITCSIU22239
-Class:      Lab_Group2
 
 PROJECT OVERVIEW
 -------------------
